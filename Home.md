@@ -23,23 +23,6 @@
 9. [Ποια είναι η διαφορά ανάμεσα στο `delay()` και το `millis()`;](09-delay-vs-millis)
 10. [Γιατί δεν δουλεύει το project μου;](10-why-is-my-project-not-working)
 
-## Σημείωση για τα links
-
-Τα παραπάνω links είναι γραμμένα ώστε να λειτουργήσουν σωστά αν δημιουργήσεις τις wiki σελίδες με τα αντίστοιχα ονόματα:
-
-- `01-what-is-arduino-and-esp32`
-- `02-pins-power-and-breadboard`
-- `03-how-code-runs-on-a-board`
-- `04-sensors-displays-and-buttons`
-- `05-i2c-spi-and-serial`
-- `06-servo-motors-and-robot-logic`
-- `07-wifi-api-and-lora`
-- `08-touch-sound-and-creative-projects`
-- `09-delay-vs-millis`
-- `10-why-is-my-project-not-working`
-
-Αν διαλέξεις διαφορετικά ονόματα στις σελίδες του GitHub Wiki, θα χρειαστεί μόνο μια μικρή αλλαγή στα links της Home.
-
 ## Βασικές ενότητες του wiki
 
 ### 1. Οι πλακέτες που χρησιμοποιούμε
